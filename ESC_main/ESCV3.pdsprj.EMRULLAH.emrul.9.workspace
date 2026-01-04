@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<WORKSPACE>
+ <FRAME activeWindow="0">
+  <PLACEMENT>01d9d0cb00030000000003c0000000000000077f0000047f000003c10000001f0000077e0000047e00000000000000000780000003c10000001f0000077e0000047e</PLACEMENT>
+  <WINDOW index="0" module="STARTUP" type="default"/>
+ </FRAME>
+ <MODULE name="ISIS">
+  <editor xcursor="0" snaprange="0" flipped="0" zoom="10" snapidx="2" gridminor="0" orgmode="0" gridmode="0" gridmajor="0" scale="10" metric="0" snap="0">
+   <centre y="0" x="0"/>
+   <origin y="0" x="0"/>
+   <world x1="-1" y2="1" x2="1" y1="-1"/>
+  </editor>
+ </MODULE>
+ <MODULE name="ARES">
+  <editor xcursor="0" snaprange="0" flipped="0" zoom="10" snapidx="3" gridminor="0" orgmode="0" gridmode="2" gridmajor="0" scale="10" metric="1" snap="0">
+   <centre y="0" x="0"/>
+   <origin y="0" x="0"/>
+   <world x1="-15240000" y2="12700000" x2="15240000" y1="-12700000"/>
+  </editor>
+ </MODULE>
+</WORKSPACE>
